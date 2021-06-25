@@ -30,3 +30,5 @@ In order to understand the above configuration it might be helpful to understand
 
 All the code in the `config.lisp` file is loaded in the `screenshotbot/config` package that is defined here: https://github.com/screenshotbot/screenshotbot-oss/blob/main/src/screenshotbot/config.lisp#L7. Use this as guide for which symbols are available by default in the config file.
 
+You can also pass the `--start-swank` flag when launching Screenshotbot to start a Swank session if you need to debug the config.
+
