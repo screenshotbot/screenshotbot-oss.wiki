@@ -26,3 +26,7 @@ In order to understand the above configuration it might be helpful to understand
 * `(make-instance 'xyz ...)` translates to `new Xyz(...)`.
 * Named arguments to functions and constructors are passed as `:arg-name arg-value`, similar to how you might do `foo(arg-name=arg-value)` in Python.
 
+## For Lisp experts
+
+All the code in the `config.lisp` file is loaded in the `screenshotbot/config` package that is defined here: https://github.com/screenshotbot/screenshotbot-oss/blob/main/src/screenshotbot/config.lisp#L7. Use this as guide for which symbols are available by default in the config file.
+
