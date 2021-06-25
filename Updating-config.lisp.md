@@ -32,3 +32,7 @@ All the code in the `config.lisp` file is loaded in the `screenshotbot/config` p
 
 You can also pass the `--start-swank` flag when launching Screenshotbot to start a Swank session if you need to debug the config.
 
+## Setting up SSO with GitHub
+
+
+
