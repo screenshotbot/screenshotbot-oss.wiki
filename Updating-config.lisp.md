@@ -17,3 +17,12 @@ If `config.lisp` contains errors, you don't want it to leave the site in a bad s
 
 In this case, if the some code crashes the global state will remain unchanged.
 
+## A Quick overview of Lisp
+
+In order to understand the above configuration it might be helpful to understand how Lisp translates to other non-Lisp languages. Roughly speaking:
+
+* `(foo ...)` in Lisp is similar to `foo(...)` in most of other languages.
+* `(setf x y)` translates roughly to `x = y`. 
+* `(make-instance 'xyz ...)` translates to `new Xyz(...)`.
+* Named arguments to functions and constructors are passed as `:arg-name arg-value`, similar to how you might do `foo(arg-name=arg-value)` in Python.
+
