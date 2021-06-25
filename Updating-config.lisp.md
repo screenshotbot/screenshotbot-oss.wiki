@@ -5,7 +5,7 @@ You can reload `config.lisp` at any time without restarting the server and witho
 
 ## Basic configuration
 
-If `config.lisp` contains errors, you don't want it to leave the site in a bad stage. It's hard to do that as long as your file looks something like this:
+You `config.lisp` should typically look something like this:
 
 ```
 (setf (installation) 
