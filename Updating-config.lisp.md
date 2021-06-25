@@ -15,7 +15,7 @@ You `config.lisp` should typically look something like this:
                             
 ```
 
-In this case, if the some code crashes the global state will remain unchanged.
+The advantage of this structure is that if there is some error in the config file it will not change any global state.
 
 ### A Quick overview of Lisp
 
