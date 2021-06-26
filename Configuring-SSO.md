@@ -9,3 +9,4 @@ As an example, if you wish to connect Screenshotbot with Google's SSO, you proba
 
 In this document, we'll describe connecting to a Keycloak Identity Provider (IdP), but most of these instructions will work with another other IdP that supports OpenID Connect.
 
+
