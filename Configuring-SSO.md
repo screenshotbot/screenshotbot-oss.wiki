@@ -9,4 +9,16 @@ As an example, if you wish to connect Screenshotbot with Google's SSO, you proba
 
 In this document, we'll describe connecting to a Keycloak Identity Provider (IdP), but most of these instructions will work with another other IdP that supports OpenID Connect.
 
+# Obtaining a client secret
+
+Let's assume you're running screenshotbot at `https://screenshotbot.example.com`. Let's assume keycload is running at `https://keycloak.example.com`.
+
+First you need to create your Client. On Keycloak, you can go to the *Clients* menu, and click *Create*. Give yourselft a *Client ID*, say `screenshotbot-example`, we'll use this name later in the configuration. Make sure your client protocol is `openid connect` and set your Access Type to `confidential`. Set the root URL to `https://screenshotbot.example.com`, and add `/account/oauth-callback` to your redirect callbacks.
+
+Once you save this, a new *Credentials* tab will show up on the top. Let's click it, and copy your secret. So now you have a *Client ID* and a *Client Secret*. We can move on to the next step.
+
+# Updating the config
+
+
+
 
