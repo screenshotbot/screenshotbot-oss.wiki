@@ -34,3 +34,6 @@ We need to update [config.lisp](https://github.com/screenshotbot/screenshotbot-o
 
 At this point you can restart your server, and you will be redirected to keycloak to sign in.
 
+# Configuring Profile pictures for GitHub as SSO
+
+We rely on the the `userinfo` endpoint of the IdP providing a `picture` argument for profile picture. If you're using Keycloak with GitHub as an IdP, then you should map "avatar_url" to "profile" as an attribute. 
