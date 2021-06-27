@@ -32,5 +32,5 @@ We need to update [config.lisp](https://github.com/screenshotbot/screenshotbot-o
                                              :issuer "https://keycloak.example.com/auth/realms/screenshotbot")))
 ```
 
-
+At this point you can restart your server, and you will be redirected to keycloak to sign in.
 
