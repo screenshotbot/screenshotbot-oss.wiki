@@ -19,6 +19,7 @@ Once you save this, a new *Credentials* tab will show up on the top. Let's click
 
 # Updating the config
 
+We need to update [config.lisp](https://github.com/screenshotbot/screenshotbot-oss/wiki/Updating-config.lisp), to set up our new authentication provider.
 
 
 
