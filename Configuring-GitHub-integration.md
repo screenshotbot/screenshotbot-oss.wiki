@@ -23,3 +23,7 @@ Update [[config.lisp|Updating config.lisp]], to enable the GitHub plugin:
                             :app-id app-id-goes-here
                             :private-key-file "/full/path/to/key-file.pem"))))
 ```
+
+# Update your CI job
+
+At this point, all you need to do is to update your CI job to use the CLI SDK to upload the screenshots. Screenshotbot will look at the Git URL, and if it looks like a GitHub repository, it will automatically send Check results.
