@@ -13,4 +13,13 @@ Once you create your app, take note of your App ID. It's usually a five-digit nu
 
 # Configuring Screenshotbot
 
-Update [config.lisp]
+Update [[config.lisp|Updating config.lisp]], to enable the GitHub plugin:
+
+```lisp
+(setf (installation) 
+      (make-instance 'installation
+                     :plugins (list 
+                        (make-instance 'github-plugin
+                            :app-id app-id-goes-here
+                            :private-key-file "/full/path/to/key-file.pem"))))
+```
