@@ -4,7 +4,7 @@ To set up Slack, you need to go through three steps.
 
 # Create a Slack application
 
-First you need to create a Slack application. Go to *Basic Information* -> *Add features and functionality* -> *Permissions*. Give the application the `slack.write` OAuth scope. We also suggest `slack.write.public` to avoid having to add the app to each channel.
+First you need to create a Slack application. Go to *Basic Information* -> *Add features and functionality* -> *Permissions*. Give the application the `chat:write` OAuth scope. We also suggest `chat:write.public` to avoid having to add the app to each channel.
 
 Also make sure the *Redirect URLs* is set up. You shouldn't need public-facing domains for this to work, it should be okay to use internal or even `http://localhost:xxxx`.
 
