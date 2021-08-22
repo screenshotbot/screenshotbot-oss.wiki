@@ -11,7 +11,7 @@ In this document, we'll describe connecting to a Keycloak Identity Provider (IdP
 
 # Obtaining a client secret
 
-Let's assume you're running screenshotbot at `https://screenshotbot.example.com`. Let's assume keycload is running at `https://keycloak.example.com`. Create a new realm called `screenshotbot`.
+Let's assume you're running screenshotbot at `https://screenshotbot.example.com`. Let's assume Keycloak is running at `https://keycloak.example.com`. Create a new realm called `screenshotbot`.
 
 First you need to create your Client. On Keycloak, you can go to the *Clients* menu, and click *Create*. Give yourselft a *Client ID*, say `screenshotbot-example`, we'll use this name later in the configuration. Make sure your client protocol is `openid connect` and set your Access Type to `confidential`. Set the root URL to `https://screenshotbot.example.com`. For valid redirect URIs add `/account/oauth-callback` and `/account/oauth-signout-callback`.
 
