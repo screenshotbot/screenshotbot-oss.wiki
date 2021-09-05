@@ -22,7 +22,7 @@ server {
 
 ## Future work: Hosting on subdirectories
 
-In the previous example configuration, we hosted Screenshotbot at `screenshotbot.example.com`. In theory we might be able to host on `example.com/screenshotbot` instead. However, we don't support this at the moment. Several things might break, including cookies, or the CLI tool. If you're planning to use subdirectories, please do reach out to us, and we'll debug all the breaking things together to fix all the issues. (I'm open to supporting this, I just want to make sure somebody actually needs it first.)
+In the previous example configuration, we hosted Screenshotbot at `screenshotbot.example.com`. In theory we might be able to host on `example.com/screenshotbot` instead. However, we don't support this at the moment. Several things might break, including cookies, or the CLI tool. If you're planning to use subdirectories, please do reach out to us, and we'll debug all the breaking things to fix all the issues. (I'm open to supporting this, I just want to make sure somebody actually needs it first.)
 
 ## HTTPS using Certbot
 
