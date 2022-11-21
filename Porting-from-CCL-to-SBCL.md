@@ -50,3 +50,29 @@ In order to migrate, modify the Dockerfile to use `--load` instead of `--script`
 ```
 ENTRYPOINT ["sbcl", "--load", "launch.lisp"]
 ```
+
+Now rebuild the docker image:
+
+```
+docker-compose build screenshotbot
+```
+
+And run the docker image with an interactive terminal:
+```
+docker-compose run -T screenshotbot
+```
+
+This time, when the exception happens, it should enter a debugger. The debugger will give you some options to recover from the exception. Most likely the top "restart looks like this:
+
+`restarts (invokable by number or by possibly-abbreviated name):                                                                                                                                                    
+  0: [INITIALIZE-STORE-RANDOM-STATE] Initialize the random state of the store.  Use                                                                                                                                
+this to reinitialize the random state of the store when porting over a                                                                                                                                             
+store from another compiler. When transactions of the application                                                                                                                                                  
+depend on the random state, you must snapshot your store before                                                                                                                                                    
+porting to the new compiler.                                                                                                                                                                                       
+``
+Press 0, and press enter. 
+
+If all goes well, everything should load from this point, and drop you to a console.
+
+Exit from the console (either Ctrl+D, or `(quit)`), undo your changes to Dockerfile, rerun `docker-compose build screenshotbot`, and launch the docker image as you normally would. It should load correctly.
