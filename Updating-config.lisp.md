@@ -5,7 +5,7 @@ You can reload `config.lisp` at any time without restarting the server and witho
 
 ## Basic configuration
 
-You `config.lisp` should typically look something like this:
+Your `config.lisp` should typically look something like this:
 
 ```
 (setf (installation) 
