@@ -9,7 +9,7 @@ Your `config.lisp` should typically look something like this:
 
 ```
 (setf (installation) 
-      (make-instance 'oss-installation
+      (make-instance 'installation
                      :domain "https://screenshotbot.example.com"
                      :plugins (list ...)
                      :auth-providers (list ...)
