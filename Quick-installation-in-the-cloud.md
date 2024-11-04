@@ -29,7 +29,9 @@ $ cd /home/screenshotbot/screenshotbot-oss && sudo -u screenshotbot git pull
 $ sudo systemctl start screenshotbot
 ```
 
-On restarting the service will automatically run any schema upgrades as long as it's not been too long since the last upgrade. We recommending upgrading at least once every 3 months.
+On restarting the service will automatically run any schema upgrades as long as it's not been too long since the last upgrade. We recommending upgrading at least once every 3 months. If it's been longer than that, just make sure you pick an earlier commit first, upgrade to that commit, and then incrementally get to the last commit.
+
+In the future, we'll have versioned commit tags to make upgrading easier.
 
 ## Failure mode
 
