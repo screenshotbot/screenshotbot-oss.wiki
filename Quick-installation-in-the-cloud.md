@@ -6,8 +6,10 @@ You also need a domain name.
 
 Use block storage as a drive for the machine. This will give you the ability to take snapshots by backups, and most cloud providers will automatically restore a machine when it fails.
 
-Once you create a machine, SSH to the machine and run the following command:
+
+Create a machine using Debian 12 (bookworm). Please note that this script only supports Debian 12, and does not support Ubuntu or any Red Hat based distros. Once you create the machine, SSH to the machine and run the following command:
 
 ```bash
 wget https://screenshotbot.io/setup-oss.sh && sudo sh setup-oss.sh
 ```
+This will automatically set up everything, and also ask you for the domain name and automatically set up HTTPS. At the end of this, your site will be available at https://<domainname>.
