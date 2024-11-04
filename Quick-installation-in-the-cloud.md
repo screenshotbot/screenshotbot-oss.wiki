@@ -14,7 +14,7 @@ wget https://screenshotbot.io/setup-oss.sh && sudo sh setup-oss.sh
 ```
 This will automatically set up everything, and also ask you for the domain name and automatically set up HTTPS. At the end of this, your site will be available at https://*domainname*.
 
-# Upgrades
+## Upgrades
 
 To upgrade, first take a snapshot of the block store. This will let you recover your state in case of any failure during the upgrade.
 
