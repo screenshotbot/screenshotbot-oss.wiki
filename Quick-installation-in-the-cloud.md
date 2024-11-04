@@ -27,3 +27,11 @@ $ sudo systemctl start screenshotbot
 ```
 
 On restarting the service will automatically run any schema upgrades as long as it's not been too long since the last upgrade. We recommending upgrading at least once every 3 months.
+
+## Failure mode
+
+If the machine goes down, AWS will recreate the machine typically within a few minutes. This is good enough for most teams.
+
+If you have a lot of screenshots and a lot of CI runs, then Screenshotbot can take several minutes to reload all the state into memory, during which the service will be down.
+
+In our commercial installation, we run a cluster of three Screenshotbot servers, which can provide a much higher availability guarantee, typically 99.999% uptime. However, supporting this is beyond the scope of this discussion. If you need such high availability, you should reach out to us for an Enterprise installation and support. 
