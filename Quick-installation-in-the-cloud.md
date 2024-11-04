@@ -15,7 +15,7 @@ This will automatically set up everything, and also ask you for the domain name 
 
 ## Minimum requirements
 
-To start with, we suggest at least 1 vCPU, 2GB of RAM, and 20GB of storage. This is not a hard requirement, and you could probably get away with 1GB of RAM and 8GB of storage. As you store more runs and screenshots, you might have to increase the machine to use more RAM and more storage. (EBS allows you to resize disks without downtime.) Usually CPU is not a bottleneck. If you start noticing a downtime at a specific time of the day every day, then it might be that a daily snapshot is taking too long to process, in which case you should increase the number of vCPU cores, and we'll do the snapshot in parallel.
+To start with, we suggest at least 1 vCPU, 2GB of RAM, and 20GB of storage. This is not a hard requirement, and you could probably get away with 1GB of RAM and 8GB of storage. As you store more runs and screenshots, you might have to increase the machine to use more RAM and more storage. (EBS allows you to resize disks without downtime.) Usually CPU is not a bottleneck.
 
 ## Upgrades
 
