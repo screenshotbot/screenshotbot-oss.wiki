@@ -1,11 +1,10 @@
-If you're just looking to quickly set up an instance of Screenshotbot, look no further.
+This document describes how you can quickly set up an instance of Screenshotbot for your development needs, on a server you run.
 
-All you need is one machine in the cloud (AWS EC2, Google Cloud Engine, Azure, Linode etc.) with a public IP address.
+All you need is one machine in the cloud (AWS EC2, Google Cloud Engine, Azure, Linode etc.) with a public IP address. You also need a domain name, which will be used for HTTPS.
 
-You also need a domain name.
+We suggest using a block storage (e.g. EBS when using AWS) as a drive for the machine, as opposed to a physical disk. This will give you the ability to take backups with snapshots, resize the underlying storage, and most cloud providers will automatically restore a machine when it fails.
 
-Use block storage as a drive for the machine. This will give you the ability to take snapshots by backups, and most cloud providers will automatically restore a machine when it fails.
-
+## Setup
 
 Create a machine using Debian 12 (bookworm). Please note that this script only supports Debian 12, and does not support Ubuntu or any Red Hat based distros. Once you create the machine, SSH to the machine and run the following command:
 
