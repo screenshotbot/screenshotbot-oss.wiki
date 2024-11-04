@@ -12,4 +12,4 @@ Create a machine using Debian 12 (bookworm). Please note that this script only s
 ```bash
 wget https://screenshotbot.io/setup-oss.sh && sudo sh setup-oss.sh
 ```
-This will automatically set up everything, and also ask you for the domain name and automatically set up HTTPS. At the end of this, your site will be available at https://<domainname>.
+This will automatically set up everything, and also ask you for the domain name and automatically set up HTTPS. At the end of this, your site will be available at https://*domainname*.
