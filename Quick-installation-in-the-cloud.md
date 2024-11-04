@@ -16,7 +16,7 @@ This will automatically set up everything, and also ask you for the domain name 
 
 ## Upgrades
 
-To upgrade, first take a snapshot of the block store. This will let you recover your state in case of any failure during the upgrade.
+To upgrade, first take a snapshot of the block device. For instance, if you're using AWS, this would be an EBS snapshot. This will let you recover your state in case of any failure during the upgrade.
 
 Then, ssh to the machine and run:
 
