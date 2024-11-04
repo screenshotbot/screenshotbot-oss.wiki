@@ -21,10 +21,9 @@ To upgrade, first take a snapshot of the block store. This will let you recover 
 Then, ssh to the machine and run:
 
 ```bash
-# sudo systemctl stop screenshotbot
-# sudo su screenshotbot
-$ cd screenshotbot-oss && git pull
-# sudo systemctl start screenshotbot
+$ sudo systemctl stop screenshotbot
+$ cd /home/screenshotbot/screenshotbot-oss && sudo -u screenshotbot git pull
+$ sudo systemctl start screenshotbot
 ```
 
 On restarting the service will automatically run any schema upgrades as long as it's not been too long since the last upgrade. We recommending upgrading at least once every 3 months.
