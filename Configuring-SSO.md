@@ -14,7 +14,7 @@ First you need to create your Client in your IdP. In your IdP, create an OpenID 
 
 Once you save this, a new *Credentials* tab will show up on the top. Let's click it, and copy your secret. So now you have a *Client ID* and a *Client Secret*. We can move on to the next step. You will most likely also be provided an *Issuer URL*. 
 
-# Updating the config
+## Updating the config
 
 We need to update [config.lisp](https://github.com/screenshotbot/screenshotbot-oss/wiki/Updating-config.lisp), to set up our new authentication provider.
 
