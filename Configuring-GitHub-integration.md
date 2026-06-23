@@ -20,7 +20,7 @@ Update [[config.lisp|Updating config.lisp]], to enable the GitHub plugin:
       (make-instance 'installation
                      :plugins (list 
                         (make-instance 'github-plugin
-                            :app-id app-id-goes-here
+                            :app-id "app-id-goes-here"
                             :private-key-file "/full/path/to/key-file.pem"))))
 ```
 
